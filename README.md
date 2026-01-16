@@ -108,7 +108,7 @@ src/
 ## Contact
 
 - Phone: +91 7832911551
-- Email: info@inventrip.com
+- Email: info@inventrip.in
 
 ## License
 
